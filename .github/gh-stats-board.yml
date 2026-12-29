@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=https://bare7a.github.io/gh-stats-board/schema/v1.json
+version: 1
+preset: developer
+username: Bare7a
+width: 840
+
+contributions:
+  show:
+    - graph
+    - total
+    - longest_streak
+    - current_streak
+
+metrics:
+  - stars
+  - contributions
+  - commits
+  - account_age
+  - longest_streak
+  - current_streak
+
+output:
+  phone: true

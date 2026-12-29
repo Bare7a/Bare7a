@@ -1,0 +1,25 @@
+name: Update stats board
+
+on:
+  push:
+    paths:
+      - .github/gh-stats-board.yml
+      - .github/workflows/update-stats.yml
+  schedule:
+    # Every day at 08:33 UTC. GitHub is less busy at odd times.
+    - cron: "33 8 * * *"
+  # By hand, with the "Run workflow" button in the Actions tab.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gh-stats-board
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: Bare7a/gh-stats-board@v1
