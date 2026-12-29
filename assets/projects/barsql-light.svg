@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="98" viewBox="0 0 144 98" role="img" font-family="-apple-system,BlinkMacSystemFont,&#39;Segoe UI&#39;,&#39;Noto Sans&#39;,Helvetica,Arial,sans-serif" text-anchor="middle">
+<title>BarSQL: SQL client in Rust</title>
+<rect x="4.5" y="3.5" width="135" height="91" rx="7.5" fill="#f6f8fa" stroke="#d1d9e0"/>
+<svg x="55" y="14" width="34" height="34" viewBox="0 0 512 512">
+<rect x="16" y="16" width="480" height="480" rx="108" fill="#0f1117" stroke="#30363d" stroke-width="8"/>
+<path fill="#60a5fa" d="M84 118v76a172 45 0 0 0 344 0v-76a172 45 0 0 1-344 0Z"/>
+<ellipse cx="256" cy="118" rx="172" ry="45" fill="#93c5fd"/>
+<path fill="#3b82f6" d="M84 218v76a172 45 0 0 0 344 0v-76a172 45 0 0 1-344 0Z"/>
+<path fill="#2563eb" d="M84 318v76a172 45 0 0 0 344 0v-76a172 45 0 0 1-344 0Z"/>
+</svg>
+<text x="72" y="66" font-size="12" font-weight="600" fill="#1f2328">BarSQL</text>
+<text x="72" y="82" font-size="11" fill="#59636e">SQL client in Rust</text>
+</svg>

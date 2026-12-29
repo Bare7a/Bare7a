@@ -3,7 +3,6 @@ version: 1
 preset: developer
 username: Bare7a
 count_private: true
-width: 840
 
 contributions:
   show:
