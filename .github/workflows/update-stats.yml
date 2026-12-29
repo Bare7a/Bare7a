@@ -23,3 +23,5 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: Bare7a/gh-stats-board@v1
+        with:
+          token: ${{ secrets.GH_STATS_TOKEN }}
