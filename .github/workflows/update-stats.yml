@@ -22,4 +22,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: Bare7a/gh-stats-board@v1
+      - uses: Bare7a/gh-stats-board@v1.0.0-beta.1
