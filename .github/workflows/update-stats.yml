@@ -22,6 +22,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      # The names come from a secret, because this repo is public.
+      - run: |
+          printf '\nexclude_repositories: %s\n' "$EXCLUDE" >> .github/gh-stats-board.yml
+        env:
+          EXCLUDE: ${{ secrets.GH_STATS_EXCLUDE }}
       - uses: Bare7a/gh-stats-board@v1
         with:
           token: ${{ secrets.GH_STATS_TOKEN }}
